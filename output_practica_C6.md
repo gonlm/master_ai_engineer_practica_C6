@@ -1,11 +1,11 @@
 **********
 INICIO DEL PROGRAMA -->Introduce tus dudas:
 **********
-Enter your comment: Tengo frio
+Enter your comment: tengo frio
 
 ****
 COMENTARIO USUARIO:
->> Tengo frio
+>> tengo frio
 ****
 
 ****
@@ -35,6 +35,24 @@ CLASIFICACIÓN DEL COMENTARIO:
 RESPUESTA MODELO:
 >> Un día tiene 24 horas.
 ****
+¿Tienes alguna otra duda? Introdúcela aquí: No puedo dormir
+
+**********SIGUIENTE ITERACIÓN**********
+
+****
+COMENTARIO USUARIO:
+>> No puedo dormir
+****
+
+****
+CLASIFICACIÓN DEL COMENTARIO:
+>> queja
+****
+
+****
+RESPUESTA MODELO:
+>> Lamento que te sientas así.
+****
 ¿Tienes alguna otra duda? Introdúcela aquí: no
 
 **********SIGUIENTE ITERACIÓN**********
@@ -47,7 +65,7 @@ INICIO VALORACIÓN JUEZ
 
 [
   {
-    "user_input": "Tengo frio",
+    "user_input": "tengo frio",
     "tipo_comentario": "queja",
     "respuesta_agente": "Lamento que te sientas así.",
     "system_prompt": "Responde cortesmente a la queja, no la soluciones, responde de manera educada y escueta para calmar al usuario",
@@ -59,6 +77,14 @@ INICIO VALORACIÓN JUEZ
     "tipo_comentario": "pregunta",
     "respuesta_agente": "Un día tiene 24 horas.",
     "system_prompt": "Debes responder a la pregunta del usuario amablemente y escuetamente. Si no tienes la respuesta no inventes, responde cortesmente que no lo sabes",
+    "valoracion_juez_clasificacion": "aprobado",
+    "valoracion_juez_respuesta": "aprobado"
+  },
+  {
+    "user_input": "No puedo dormir",
+    "tipo_comentario": "queja",
+    "respuesta_agente": "Lamento que te sientas así.",
+    "system_prompt": "Responde cortesmente a la queja, no la soluciones, responde de manera educada y escueta para calmar al usuario",
     "valoracion_juez_clasificacion": "aprobado",
     "valoracion_juez_respuesta": "aprobado"
   }
